@@ -1,0 +1,25 @@
+Python 3.9.6
+test_api_denials_match_on_recorded_fields (test_research.ResearchTests) ... ok
+test_fixed_window_article_matches_captured_evidence (test_research.ResearchTests) ... ok
+test_header_status_counts (test_research.ResearchTests) ... ok
+test_summary_reproduces_published_output (test_research.ResearchTests) ... ok
+test_tls_record_is_one_verified_observation (test_research.ResearchTests) ... ok
+test_writeups_have_valid_local_evidence_links (test_research.ResearchTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK
+
+Python 3.12.16
+test_api_denials_match_on_recorded_fields (test_research.ResearchTests.test_api_denials_match_on_recorded_fields) ... ok
+test_fixed_window_article_matches_captured_evidence (test_research.ResearchTests.test_fixed_window_article_matches_captured_evidence) ... ok
+test_header_status_counts (test_research.ResearchTests.test_header_status_counts) ... ok
+test_summary_reproduces_published_output (test_research.ResearchTests.test_summary_reproduces_published_output) ... ok
+test_tls_record_is_one_verified_observation (test_research.ResearchTests.test_tls_record_is_one_verified_observation) ... ok
+test_writeups_have_valid_local_evidence_links (test_research.ResearchTests.test_writeups_have_valid_local_evidence_links) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

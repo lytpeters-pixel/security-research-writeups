@@ -1,0 +1,26 @@
+{
+  "api": {
+    "absent_record_status": 404,
+    "captured_bodies_equal": true,
+    "captured_headers_equal": true,
+    "denied_record_status": 404
+  },
+  "headers": {
+    "baseline": {
+      "missing": 5,
+      "not_applicable": 1
+    },
+    "hardened": {
+      "not_applicable": 1,
+      "pass": 3,
+      "review": 2
+    }
+  },
+  "tls": {
+    "cipher": "ECDHE-RSA-CHACHA20-POLY1305",
+    "evidence_source": "verified_loopback_handshake",
+    "identity": "localhost",
+    "protocol": "TLSv1.2",
+    "verified": true
+  }
+}
